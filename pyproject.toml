@@ -1,0 +1,16 @@
+[project]
+name = "tutor-app"
+version = "0.1.0"
+description = "유주의 시험공부 튜터 — long-context AI tutor"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.40",
+    "anthropic>=0.40",
+    "openai>=1.60",
+    "pypdf>=5.0",
+    "python-dotenv>=1.0",
+    "httpx>=0.27",
+]
+
+# build-system을 일부러 비워둠 → uv가 이 폴더를 "패키지"로 설치하려 하지 않고
+# 의존성만 설치함. app.py / tutor.py 같은 평범한 스크립트 프로젝트에 적합.

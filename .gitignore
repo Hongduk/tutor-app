@@ -1,0 +1,25 @@
+# 환경변수 — 절대 올리면 안 됨
+.env
+
+# 교과서 PDF — 저작권
+textbooks/
+
+# Upstage 파싱 결과 JSON (교과서 내용 포함)
+**/parsed/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+.uv/
+
+# uv lock (선택 — 올리면 재현성 좋아짐, 빼도 무방)
+# uv.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
